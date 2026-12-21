@@ -39,3 +39,5 @@ would become persons.
   only (as in 19.0).
 - With `partner_firstname` the name field is read-only for persons: set the type first,
   then the name (also in `Form` tests).
+- `company_type` is defined here (removed from base in 20.0), so its label and selection
+  values need this module's `i18n/de.po`; base no longer translates them.
